@@ -7,7 +7,7 @@ const Products = () => {
   // Backend API URL
   const API_URL = "https://backend-studentdt-3.onrender.com/";
 
-  useEffect(() => {
+  useEffect(() => { 
     fetchProducts();
   }, []);
 
